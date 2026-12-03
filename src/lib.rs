@@ -1,5 +1,5 @@
-// SPDX-License-Identifier: Apache-2.0
-//! SigmaOS-herdr-runtime-live-coding-agents — SigmaOS herdr-runtime-live-coding-agents component inspired by Linux Mint / Omarchy / Arch Linux.
+// SPDX-License-Identifier: GPL-3.0-or-later
+//! SigmaOS-herdr-runtime-live-coding-agents — SigmaOS herdr-runtime-live-coding-agents component SigmaOS-native component
 //!
 //! Lifecycle state machine: idle -> running -> stopped, fail-fast transitions.
 //! Principles: single responsibility, fail-fast, defensive programming,
