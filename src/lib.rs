@@ -53,31 +53,46 @@ impl Service {
     /// Create a service; fails fast on empty name.
     pub fn new(name: impl Into<String>) -> Result<Self, ServiceError> {
         let name = name.into();
-        if name.trim().is_empty() { return Err(ServiceError::EmptyName); }
-        Ok(Self { name, state: ServiceState::Idle })
+        if name.trim().is_empty() {
+            return Err(ServiceError::EmptyName);
+        }
+        Ok(Self {
+            name,
+            state: ServiceState::Idle,
+        })
     }
 
     /// Start the service.
     pub fn start(&mut self) -> Result<(), ServiceError> {
         match self.state {
             ServiceState::Running => Err(ServiceError::AlreadyRunning),
-            ServiceState::Idle | ServiceState::Stopped => { self.state = ServiceState::Running; Ok(()) }
+            ServiceState::Idle | ServiceState::Stopped => {
+                self.state = ServiceState::Running;
+                Ok(())
+            }
         }
     }
 
     /// Stop the service.
     pub fn stop(&mut self) -> Result<(), ServiceError> {
         match self.state {
-            ServiceState::Running => { self.state = ServiceState::Stopped; Ok(()) }
+            ServiceState::Running => {
+                self.state = ServiceState::Stopped;
+                Ok(())
+            }
             _ => Err(ServiceError::NotRunning),
         }
     }
 
     /// Current state.
-    pub fn state(&self) -> ServiceState { self.state }
+    pub fn state(&self) -> ServiceState {
+        self.state
+    }
 
     /// Service name.
-    pub fn name(&self) -> &str { &self.name }
+    pub fn name(&self) -> &str {
+        &self.name
+    }
 }
 
 #[cfg(test)]
@@ -111,7 +126,6 @@ mod tests {
     fn empty_name_fails() {
         assert!(Service::new(" ").is_err());
     }
-
 }
 
 /// Backwards-compatible component handle (kept for existing callers/tests).
@@ -123,6 +137,8 @@ pub struct Component {
 impl Component {
     /// Create the component handle.
     pub fn new() -> Self {
-        Self { name: "SigmaOS Component" }
+        Self {
+            name: "SigmaOS Component",
+        }
     }
 }
