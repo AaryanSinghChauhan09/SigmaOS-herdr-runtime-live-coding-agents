@@ -1,6 +1,6 @@
 ---
 name: sigmaos-herdr-runtime-live-coding-agents-maintenance
-description: Maintain SigmaOS-herdr-runtime-live-coding-agents (system): Live-coding agent runtime (herdr)
+description: "Maintain SigmaOS-herdr-runtime-live-coding-agents (system): Live-coding agent runtime (herdr)"
 ---
 
 # SigmaOS-herdr-runtime-live-coding-agents Maintenance & Parity Skill
