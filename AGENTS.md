@@ -1,4 +1,4 @@
-# AGENTS.md — SigmaOS-abs
+# AGENTS.md — SigmaOS-herdr-runtime-live-coding-agents
 
 ## Build & Test
 
