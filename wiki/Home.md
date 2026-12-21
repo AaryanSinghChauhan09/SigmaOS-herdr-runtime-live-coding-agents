@@ -4,7 +4,7 @@ Live-coding agent runtime (herdr)
 
 ## Overview
 
-`SigmaOS-herdr-runtime-live-coding-agents` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-herdr-runtime-live-coding-agents` — Live-coding agent runtime (herdr). It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
