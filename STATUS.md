@@ -61,3 +61,13 @@ Architectural and reliability patterns inspired by mature open-source components
 1. Implement streaming inference/DataFrame iterators with explicit memory/VRAM budgets and resumable checkpoints (Polars/llama.cpp pattern).
 2. Sandbox agent tool execution with capability-restricted filesystem/network boundaries.
 3. Add deterministic numerical stability, NaN/empty-input, and tool-failure regression tests.
+
+<!-- sigmaos-whats-next:begin -->
+
+## What's next
+
+- **Declared maturity:** `implemented`
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
+<!-- sigmaos-whats-next:end -->
