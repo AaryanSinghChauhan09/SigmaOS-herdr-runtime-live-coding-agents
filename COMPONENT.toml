@@ -5,5 +5,9 @@ description = "Live-coding agent runtime (herdr)"
 contracts = ['herdr-runtime', 'agent-dispatcher', 'live-eval-bridge']
 upstream_inspirations = ['https://github.com/AaryanSinghChauhan09/herdr']
 
+[contract]
+provides = []
+depends_on = ["SigmaOS-system"]
+
 [maturity]
 status = "implemented"
