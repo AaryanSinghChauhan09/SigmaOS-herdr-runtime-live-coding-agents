@@ -2,6 +2,7 @@
 name = "SigmaOS-herdr-runtime-live-coding-agents"
 tier = 3
 description = "Live-coding agent runtime (herdr)"
+license = "GPL-3.0-or-later"
 contracts = ['herdr-runtime', 'agent-dispatcher', 'live-eval-bridge']
 upstream_inspirations = ['https://github.com/AaryanSinghChauhan09/herdr']
 
