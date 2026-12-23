@@ -5,7 +5,7 @@ description = "Live-coding agent runtime (herdr)"
 language = "rust"
 license = "GPL-3.0-or-later"
 contracts = ['herdr-runtime', 'agent-dispatcher', 'live-eval-bridge']
-upstream_inspirations = ['https://github.com/AaryanSinghChauhan09/herdr']
+upstream = ["https://github.com/AaryanSinghChauhan09/herdr"]
 
 [contract]
 provides = []
