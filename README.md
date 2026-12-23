@@ -1,7 +1,7 @@
 # SigmaOS-herdr-runtime-live-coding-agents
 
 - **Description:** Live-coding agent runtime (herdr)
-- **Language:** Rust · **Maturity:** implemented
+- **Language:** Rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~190 non-empty LOC
 - **Tests:** `tests/` present
 - **Depends on:** `SigmaOS-system`
