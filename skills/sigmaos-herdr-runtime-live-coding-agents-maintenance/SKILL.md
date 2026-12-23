@@ -21,7 +21,7 @@ Use this skill whenever modifying `SigmaOS-herdr-runtime-live-coding-agents` cod
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 3 |
 | **Provides** | None declared |
-| **Depends on** | None declared |
+| **Depends on** | "SigmaOS-system" |
 
 ## 2. Current Status
 
