@@ -2,6 +2,7 @@
 name = "SigmaOS-herdr-runtime-live-coding-agents"
 tier = 3
 description = "Live-coding agent runtime (herdr)"
+language = "rust"
 license = "GPL-3.0-or-later"
 contracts = ['herdr-runtime', 'agent-dispatcher', 'live-eval-bridge']
 upstream_inspirations = ['https://github.com/AaryanSinghChauhan09/herdr']
@@ -12,3 +13,4 @@ depends_on = ["SigmaOS-system"]
 
 [maturity]
 status = "Implemented"
+test_evidence = "GitHub Actions CI workflow present (.github/workflows)"
